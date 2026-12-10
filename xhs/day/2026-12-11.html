@@ -1,0 +1,162 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>今天写啥 · 2026-12-11 · 归档</title><style>
+:root{--bg:#f3f1eb;--surface:#fffcf7;--ink:#1a1c1b;--ink-2:#3d433f;--mut:#59656b;--line:#e2ddd2;--accent:#0d6b52;--accent-soft:#e4f3ec;--warn:#8a5a00;--warn-soft:#fff3d6;--ok:#1e6b3a;--ok-soft:#e6f4ea;--shadow:0 1px 2px rgba(26,28,27,.04),0 8px 24px rgba(26,28,27,.06);--r:14px;--nav-w:14rem}
+*{box-sizing:border-box}html{scroll-behavior:auto}
+body{margin:0;color:var(--ink);background:var(--bg);font:16.5px/1.7 "PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.shell{display:grid;grid-template-columns:var(--nav-w) minmax(0,1fr);max-width:none;margin:0 auto;min-height:100vh}
+.nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:1.4rem 1rem 2rem;border-right:1px solid var(--line);background:linear-gradient(180deg,#f7f5ef,var(--bg))}
+.nav .brand{font-weight:750;font-size:.95rem;margin:0 0 .3rem}
+.nav .meta{font-size:.76rem;color:var(--mut);margin:0 0 1rem;line-height:1.45}
+.nav a{display:block;color:var(--ink-2);text-decoration:none;font-size:.82rem;padding:.32rem .5rem;border-radius:8px;margin:.08rem 0}
+.nav a:hover,.nav a:focus,.nav a.on{background:var(--accent-soft);color:var(--accent)}
+.nav a.on{font-weight:650}
+.nav .sec{font-size:.7rem;letter-spacing:.06em;color:var(--mut);margin:.9rem 0 .3rem;padding-left:.5rem}
+.main{padding:1.6rem clamp(1rem,3vw,3rem) 4rem;min-width:0;max-width:78rem}
+h1{font-size:clamp(1.35rem,2.2vw,1.75rem);letter-spacing:-.025em;margin:0 0 .55rem;font-weight:750;line-height:1.28}
+h2{font-size:1.2rem;margin:2.4rem 0 1rem;padding-bottom:.4rem;border-bottom:2px solid var(--accent);font-weight:700;scroll-margin-top:.5rem;letter-spacing:-.01em}
+h3{font-size:1rem;margin:.15rem 0 .45rem;font-weight:700}
+p,li{color:var(--ink-2)}.muted{color:var(--mut);font-size:.92rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;margin:.7rem 0;box-shadow:var(--shadow)}
+.verdict{border-color:#b7d9cb;border-left:4px solid var(--accent);background:linear-gradient(180deg,#fff,#fffcf7);padding:1.15rem 1.25rem 1.2rem}
+.verdict .lead{margin:0 0 .85rem;color:var(--ink);font-weight:650;font-size:1.05rem;max-width:46rem;line-height:1.75}
+.verdict ul{margin:.2rem 0 .7rem;padding-left:1.15rem}
+.verdict li{margin:.35rem 0}
+.one{font-size:.95rem;color:var(--ok);background:var(--ok-soft);border-radius:10px;padding:.65rem .85rem;margin:.85rem 0 0;font-weight:650}
+.tag{display:inline-block;font-size:11px;font-weight:650;background:var(--ok-soft);color:var(--ok);padding:.1rem .45rem;border-radius:999px;margin-left:.35rem;vertical-align:middle}
+.tag.accent{background:var(--accent-soft);color:var(--accent)}
+.warn{font-size:.86rem;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:.55rem .7rem;margin:.7rem 0}
+a{color:var(--accent);text-underline-offset:3px}
+code{font-size:.78rem;background:#efeae0;padding:.05rem .3rem;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:.86rem;background:var(--surface);margin:.5rem 0}
+th,td{border:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top}th{background:#efeae0}
+.tw{overflow-x:auto;margin:.5rem 0 1.2rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tw table{margin:0;min-width:36rem}
+.tw th{background:#f7f5ef;font-size:.78rem;color:var(--mut)}
+.tw td,.tw th{padding:.55rem .7rem}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-weight:650;color:var(--accent)}
+td.nowrap{white-space:nowrap}
+ul.compact{margin:.2rem 0 0;padding-left:1.1rem;font-size:.84rem}
+.kwgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17.5rem,1fr));gap:1rem;align-items:stretch}
+.kwcard{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.05rem 1.05rem;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:100%}
+.kwh{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;margin:0 0 .55rem;padding-bottom:.55rem;border-bottom:1px solid var(--line)}
+.kwh h3{margin:0;font-size:1.02rem;font-weight:750;letter-spacing:-.01em}
+.kwbadge{flex:0 0 auto;font-size:.72rem;font-weight:650;color:var(--accent);background:var(--accent-soft);padding:.18rem .5rem;border-radius:999px;white-space:nowrap}
+.kwnote{margin:0 0 .7rem;font-size:.88rem;color:var(--mut);line-height:1.55}
+ol.posts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem;flex:1}
+ol.posts li{margin:0;padding:.55rem .6rem;border-radius:10px;background:#f7f5ef;border:1px solid transparent}
+ol.posts li:hover{border-color:var(--line);background:#fff}
+ol.posts a{display:block;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:650;font-size:.92rem;line-height:1.4}
+.pmeta{display:block;margin-top:.28rem;font-size:.75rem;color:var(--mut);font-weight:500;line-height:1.4}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:1rem}
+.cols .card{margin:0;padding:1.05rem 1.15rem}
+.cols .card h3{margin:0 0 .55rem;font-size:1.02rem;line-height:1.35}
+.cols .card p{margin:.45rem 0;font-size:.92rem}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr));gap:1rem;align-items:start}
+.pick{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.15rem 1.2rem;margin:0;box-shadow:var(--shadow);position:relative}
+.pick .n{position:absolute;top:.95rem;right:1rem;font-size:.72rem;font-weight:700;color:var(--mut);letter-spacing:.04em}
+.pick h3{font-size:1.08rem;margin:0 1.8rem .55rem 0;font-weight:750;line-height:1.35}
+.row{margin:.45rem 0;font-size:.92rem;line-height:1.55}
+.row b{display:block;font-size:.72rem;color:var(--mut);font-weight:650;letter-spacing:.03em;margin-bottom:.08rem}
+.insp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:.75rem}
+.insp li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin:0;box-shadow:var(--shadow)}
+.insp .t{font-weight:650;font-size:.95rem}
+.insp .m{font-size:.8rem;color:var(--mut);margin-top:.15rem}
+.insp .a{font-size:.86rem;color:var(--ink-2);margin-top:.25rem}
+ul.x{margin:.4rem 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.65rem}
+ul.x li{margin:0;padding:.85rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+ul.x li b{display:block;margin-bottom:.25rem;color:var(--ink)}
+.signals{margin:.3rem 0 0;padding-left:1.15rem}
+.signals li{margin:.28rem 0;color:var(--ink-2);font-size:.92rem}
+.foot{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem}
+.mob{display:none;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:.35rem;margin:0 0 1rem;position:sticky;top:0;z-index:5;background:var(--bg);padding:.55rem 0}
+.mob a{font-size:.78rem;background:var(--accent-soft);color:var(--accent);text-decoration:none;padding:.2rem .5rem;border-radius:999px;white-space:nowrap}
+.mob a.on{background:var(--accent);color:#fff}
+details.rawfold{margin:1rem 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:.4rem .9rem .9rem}
+details.rawfold > summary{cursor:pointer;font-weight:700;padding:.55rem 0;color:var(--ink)}
+.hub-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.05rem;margin:.6rem 0;box-shadow:var(--shadow)}
+.hub-card a{color:var(--ink);text-decoration:none;font-weight:700;font-size:1.02rem}
+.hub-card a:hover{color:var(--accent)}
+.hub-card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.9rem}
+.toc a{display:inline-block;margin:0 .55rem .35rem 0;font-size:.88rem;color:var(--accent);text-decoration:none;background:var(--accent-soft);padding:.28rem .6rem;border-radius:999px}
+.partial{font-size:.86rem;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:.55rem .7rem;margin:0 0 1rem}
+.sec-ico{display:inline-block;margin-right:.35rem;font-style:normal;font-weight:700;opacity:.9}.brand-row{display:flex;align-items:center;gap:.55rem;margin:0 0 .3rem}.brand-row img{width:28px;height:28px;border-radius:7px;flex:0 0 auto}.rawfold{margin:.6rem 0 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:.4rem .9rem .7rem}.rawfold summary{cursor:pointer;font-weight:650;color:var(--accent);padding:.35rem 0}
+.topics{grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.topics .pick{min-width:0;overflow-wrap:anywhere;background:#fffcf7;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem 1.05rem}
+.topics .pk-top{display:flex;align-items:center;justify-content:space-between;min-height:1.3rem;margin-bottom:.35rem}
+.topics .pick .n{position:static}
+.topics .pick h3{color:var(--accent);margin:0 0 .5rem;font-size:1.05rem}
+.topics .pill{display:inline-block;font-size:.72rem;font-weight:650;background:var(--accent-soft);color:var(--accent);padding:.12rem .6rem;border-radius:999px}
+.topics .who,.topics .why1{margin:.3rem 0;font-size:.92rem;line-height:1.55}
+.topics .who b{font-size:.72rem;color:var(--mut);margin-right:.4rem}
+.topics .refs{margin:.45rem 0 .2rem;padding-left:1.1rem;font-size:.86rem}
+.topics .refs li{margin:.15rem 0}
+.topics details.more{margin-top:.5rem;font-size:.88rem}
+.topics details.more>summary{cursor:pointer;color:var(--accent);font-weight:650}
+details.verdict-fold{margin:1rem 0 0}
+details.verdict-fold>summary{cursor:pointer;font-weight:650;color:var(--mut);padding:.35rem 0}
+@media(max-width:900px){
+  .shell{grid-template-columns:1fr}.nav{display:none}.mob{display:flex}
+  .main{padding:1.1rem 1rem 3rem}
+  h2,h1{scroll-margin-top:3.6rem}
+  .topics,.cols,.kwgrid,.insp{grid-template-columns:1fr}
+  .mob{margin:0 -1rem .8rem;padding:.5rem 1rem}
+  .kwh{flex-wrap:wrap}
+}
+</style><link rel="stylesheet" href="../xhs-shell.css" data-xhs-shell></head><body><div class="shell"><aside class="nav"><div class="brand-row"><img src="../icon.svg" alt=""/><p class="brand" style="margin:0">每日选题 · 12/11</p></div><p class="meta">私密 x-digest · 2 张卡片达标未精读；Amber 无新帖；无新登记；补登未做；X 早报已到；推荐流未采</p><div class="sec">本页</div><a href="#top" data-s="top">今天什么火</a><a href="#xhs" data-s="xhs">帖子与原因</a><a href="#picks" data-s="picks">建议选题</a><a href="#deep" data-s="deep">主题对应</a><a href="#feed" data-s="feed">推荐流</a><a href="#insp" data-s="insp">X 新赞</a><a href="#xdiff" data-s="xdiff">X 早报旁证</a><a href="#raw" data-s="raw">覆盖与待核</a><a href="#watch" data-s="watch">观察中</a><a href="#notes" data-s="notes">来源说明</a><a href="#day-foot" data-s="day-foot">页脚</a><div class="sec">其他</div><a href="index.html">往期日页</a><a href="../">小红书全入口</a><a href="2026-12-10.html">← 12-10</a></aside><main class="main"><nav class="mob"><a href="#top" data-s="top">今天什么火</a><a href="#xhs" data-s="xhs">帖子与原因</a><a href="#picks" data-s="picks">建议选题</a><a href="#deep" data-s="deep">主题对应</a><a href="#feed" data-s="feed">推荐流</a><a href="#insp" data-s="insp">X 新赞</a><a href="#xdiff" data-s="xdiff">X 早报旁证</a><a href="#raw" data-s="raw">覆盖与待核</a><a href="#watch" data-s="watch">观察中</a><a href="#notes" data-s="notes">来源说明</a><a href="#day-foot" data-s="day-foot">页脚</a><a href="../">小红书</a></nav><style>.hf article.post{border:1px solid var(--line);border-radius:var(--r);background:var(--surface);padding:.9rem 1.05rem;margin:.8rem 0;box-shadow:var(--shadow)}.hf article.post h3{margin:0 0 .4rem;font-size:1.02rem}.hf dl{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:.2rem .8rem;margin:.4rem 0;font-size:.92rem}.hf dt{color:var(--mut)}.hf dd{margin:0;overflow-wrap:anywhere}.hf .why{margin:.3rem 0 0;padding-left:1.1rem}.hf .why li{margin:.2rem 0}.hf .flag{display:inline-block;font-size:.75rem;font-weight:650;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:.05rem .5rem;margin-left:.4rem;vertical-align:middle}.hf .tw td{overflow-wrap:anywhere}@media(max-width:600px){.hf dl{grid-template-columns:1fr}.hf dd{margin-bottom:.3rem}}</style><h1 id='top'>今天写啥 · 2026-12-11</h1><div class='hf'><p class='muted'>口径：大号只读；最多点赞+一周内。面板无一个月内。今天有 2 张卡片达标，详情没打开，不给做法。Amber 无新帖。补登未做。X 早报已到。</p><p class="muted" id="hot-rule">热帖门槛：近7天赞≥200或藏≥300；8到30天赞≥500或藏≥800。小号只是达标后的加分，不是入选条件。</p><div class="card">
+<p class="lead">今天有 2 张近 7 天卡片达标。其中 1 张在「已通知」前排，1 张在「让AI写数据报告」前排。三个词都用页顶搜索框，「最多点赞」+「一周内」。面板没有「一个月内」，未改用「半年内」。三张筛选截图都见「最多点赞」「一周内」高亮，右上「已筛选」。搜索、大号主页和 Amber 主页都是只读，过程中未见 300031。详情没有打开，所以正文、描述、评论、详情页赞藏评和作者粉丝都没核到。不把卡片标题当成已核对的详情原文，也不给做法。</p>
+<p>卡片达标口径：近 7 天且可见赞≥200（收藏在卡片上均未显示，不写成 0）；8–30 天窗口要可见赞≥500 或可见藏≥800。近 7 天窗口按采集日 2026-12-11 计为 12-04 至 12-11；8–30 天约为 11-11 至 12-03。</p>
+<ul>
+<li>已通知（TK-12）：扫前排约 12 张，开详情 0。卡片达标 1 张，可见赞 280。封面是足球画面。</li>
+<li>功能上线没效果（TK-13）：扫前排约 12 张，开详情 0。可见赞最高 9，是「Ai评测面试-19-Agent上线效果差怎么办」（一辰-Ai 测试，2天前）。没有达标卡。有的卡片只显示赞图标、没有数字，不写成 0。</li>
+<li>让AI写数据报告（TK-11）：扫前排约 12 张，开详情 0。卡片达标 1 张，可见赞 2143。</li>
+</ul>
+<p>卡片达标（近 7 天窗口；以下是搜索卡片上的可见信息，详情未打开。采集约 07:27–07:29 北京时间）：</p>
+<ul>
+<li>卡片无标题文字｜大贝7｜卡片时间「昨天 17:46」｜赞 280｜藏未显示｜图文｜<a href="https://www.xiaohongshu.com/explore/6b1a75040000000012039a45" target="_blank" rel="noopener">6b1a7504</a>｜来自「已通知」｜封面可见「NICO PAZ」「Wants to join United」，是足球画面。同词其余前排标题多是考试、面试、校招通知。和「自动化任务需要已通知中间态」不是一件事｜作者粉丝待核</li>
+<li>白花上万块才懂：AI只会顺着你往下编｜轩然 AI 原住民｜卡片时间「6天前」｜赞 2143｜藏未显示｜视频｜<a href="https://www.xiaohongshu.com/explore/6b12f3ad000000001600bb01" target="_blank" rel="noopener">6b12f3ad</a>｜来自「让AI写数据报告」｜封面可见「AI输在太听话」。标题看起来和 AI 顺着往下编有关。是不是在讲数据报告里把事实和解释分开，详情没打开，没有正文可核｜作者粉丝待核</li>
+</ul>
+<p>点名监控：红发魔女Amber 今天没有新帖。置顶之后第一条仍是 12-09 记下的「一句话生成电影级配音，AI视频秒变大片」（<a href="https://www.xiaohongshu.com/explore/6b1788c4000000002501df7e" target="_blank" rel="noopener">6b1788c4</a>），视频。卡片可见赞两个时点并列：2026-12-10 约 07:21 为 77，今天约 07:25 为 167。收藏、发布时间未显示。赞 167 未到近 7 天赞≥200，不进热帖区。</p>
+</div><h2 id='xhs'>帖子、数据与可能原因</h2><div class="card">
+<p>今天没有已精读的达标热帖，所以没有逐帖拆「可能为什么受欢迎」。两张卡片过了近 7 天赞≥200 的门槛，详情没有打开，粉丝待核。从卡片看，一张没有标题文字、封面是足球，和「已通知」中间态对不上；另一张标题是「白花上万块才懂：AI只会顺着你往下编」，和「让AI写数据报告，先划清事实和解释的边界」只在卡片文字上沾边，正文没读。不给做法。</p>
+</div><h2 id='picks'>建议怎么写</h2><div class="card">
+<p>今天没有已精读的达标热帖，不给做法或选题。写稿仍等 Ocean 点头，发布另需聊天里明确批准。</p>
+</div><h2 id='deep'>主题 × 关键词 × 证据对应</h2><div class="card">
+<p>发布地图开跑时用 Mac Mini 上 publication.py list 读取，map_digest 为 <code>a7dec48f374c735e9d0321dffb23600fec6967ea710c0bdc89d808678a83b77b</code>，与 2026-12-06 登记「1205 大模型 排行榜Top50」之后相同，也与 2026-12-07 至 2026-12-10 相同。记录 34 条（含更正），conflicts 为空，唯一 URL 26 条。</p>
+<p>今天约 07:24 北京时间只读打开大号主页一次。昵称「AI具身牛马」，关注 41，粉丝 79，获赞与收藏 2155，IP属地广东（12-10 记录为美国）。页面另有「笔记・18」；列表可见 26 张卡片。26 张笔记 ID 全部对上已登记名单，无新帖。第一张仍是「1205 大模型 排行榜Top50」（<a href="https://www.xiaohongshu.com/explore/6b137fa8000000000b03815f" target="_blank" rel="noopener">6b137fa8</a>），图文，卡片可见赞 118（昨天 86）。</p>
+<p>头部并列：关注 41 到 41；粉丝 77 到 79；获赞与收藏 2113 到 2155。只并列两个时点，不说上涨或下跌。</p>
+<p>新登记：0。补登：今天没有打开旧帖详情。近几天打开笔记详情多次遇到 300031，今天详情一律没开。补登 0 篇。仍有 9 篇欠初发日期。26 篇当前 URL 的来源链接都还未录。</p>
+</div><h2 id='feed'>推荐流</h2><div class="card"><p>推荐流今天没有采。</p></div><h2 id='insp'>Ocean 灵感 · X 新赞</h2><div class="card">
+<p>X 点赞只读拉取点赞列表前 40 条，按已入库 status id 去重。账号 @max59546071。前 40 条的 id 及顺序与 2026-12-10 快照完全相同。接口不给点赞时刻。今天追加 0 条。不当热帖替代。</p>
+</div><h2 id='xdiff'>X 早报旁证</h2><div class="card">
+<p>情报官3 早报已落地。线上 <a href="https://zhenchuanwuzc-max.github.io/x-digest/2026-12-11.html" target="_blank" rel="noopener">2026-12-11.html</a> 返回 200。站点仓库 origin/main 有提交「Publish 2026-12-11 digest」（北京时间 2026-12-11 05:59）。页内「12月11日 星期五 · 6 条」：OpenAI 说 GPT-6.2 Astra 几小时把冷冻电镜图像变成蛋白质三维图谱；开发者发现 GitLab 19.2 起在页面里藏了一段给 AI 智能体看的隐藏指令；Claude Duet 结束研究预览、正式推出；Anthropic 公布近 50 万人参与的 AI 影响调查结果；Google 发布 Gemini Transcribe 1 和 Transcribe Live 1；Claude 上线统一的更新日志页面。只作主题信号，没有据此改今天的主线词或选题。</p>
+</div><h2 id='raw'>关键词覆盖与待核库</h2><div class="card">
+<p>搜索证据：三词均为页顶搜索框。面板无「一个月内」，未用「半年内」。筛选截图都见「最多点赞」+「一周内」高亮和右上「已筛选」。截图在 observations/2026-12-11/shots/。</p>
+<ul>
+<li>已通知：搜索阶段开详情 0。近 7 天卡片达标 1 张。截图 search-已通知-filter.png、search-已通知-list.png。</li>
+<li>功能上线没效果：搜索阶段开详情 0。没有达标卡。截图 search-功能上线没效果-filter.png、search-功能上线没效果-list.png。</li>
+<li>让AI写数据报告：搜索阶段开详情 0。近 7 天卡片达标 1 张。截图 search-让AI写数据报告-filter.png、search-让AI写数据报告-list.png。</li>
+</ul>
+<p>大号主页与 Amber 主页截图见同目录 main-profile.png、notes-bottom.png、amber-profile.png。</p>
+</div><details class="rawfold" id="watch"><summary>观察中（未达标）</summary><div class="card">
+<p>红发魔女Amber（hongfamonvAI）今天约 07:25 北京时间只读打开主页一次。粉丝 12.5万（昨天 12.5万），获赞与收藏 152.7万（昨天 152.6万），关注 115（昨天 115），IP属地四川。置顶仍是爱丽丝 3D 游戏（卡片赞 5439，昨天 5395）和自动包装口播（8572，昨天 8568）。无新帖。置顶之后第一条仍是「一句话生成电影级配音，AI视频秒变大片」（<a href="https://www.xiaohongshu.com/explore/6b1788c4000000002501df7e" target="_blank" rel="noopener">6b1788c4</a>），卡片可见赞 77 到 167，两个时点并列。下一条「不用AI视频模型，教你3种创意动画🔥」（<a href="https://www.xiaohongshu.com/explore/6b14b427000000000c00c630" target="_blank" rel="noopener">6b14b427</a>）412 到 449。人物库暂无独立成长页，只更新 amber.json。</p>
+<p><b>观察中（未达标）：</b>不够门槛，不当热帖，不给选题。</p>
+<ul>
+<li>一句话生成电影级配音，AI视频秒变大片｜红发魔女Amber｜卡片时间未显示｜赞 167｜藏未显示｜来自点名监控，12-09 已记为新帖，今天不是新帖｜<a href="https://www.xiaohongshu.com/explore/6b1788c4000000002501df7e" target="_blank" rel="noopener">6b1788c4</a></li>
+<li>27护师新通知已出，正策变了！｜澄略-小德哩优｜昨天 17:30｜赞 167｜藏未显示｜图文｜来自「已通知」｜<a href="https://www.xiaohongshu.com/explore/6b1a6978000000001003ce09" target="_blank" rel="noopener">6b1a6978</a></li>
+<li>年终述职不会写？把这段指令全部丢给AI｜灰灰香尼（AI 版）｜5天前｜赞 183｜藏未显示｜视频｜来自「让AI写数据报告」｜<a href="https://www.xiaohongshu.com/explore/6b130c1a000000002a00650a" target="_blank" rel="noopener">6b130c1a</a></li>
+<li>Ai评测面试-19-Agent上线效果差怎么办｜一辰-Ai 测试｜2天前｜赞 9｜藏未显示｜图文｜来自「功能上线没效果」｜<a href="https://www.xiaohongshu.com/explore/6b1753250000000013005334" target="_blank" rel="noopener">6b175325</a></li>
+</ul>
+</div></details><h2 id='notes'>来源与说明</h2><div class="card">
+<p>X 早报已到。大号主页、Amber 主页和三词搜索只读，未见 300031。今天没有打开笔记详情，也没有点旧帖做补登。写稿等 Ocean 点头，发布另需聊天里明确批准。</p>
+</div></div><p class='foot' id='day-foot'>私密 · <a href='index.html'>往期日页</a> · <a href='../'>小红书全入口</a></p></main></div><script>
+(function(){
+  var ids=["top", "xhs", "picks", "deep", "feed", "insp", "xdiff", "raw", "watch", "notes", "day-foot"], links=document.querySelectorAll('[data-s]');
+  function cur(){
+    var y=window.scrollY+80, c=ids[0];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]); if(el&&el.offsetTop<=y) c=ids[i];}
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-2) c=ids[ids.length-1];
+    links.forEach(function(a){var on=a.getAttribute('data-s')===c; a.classList.toggle('on',on);
+      if(on&&a.parentNode.classList.contains('mob')){var p=a.parentNode; p.scrollLeft=a.offsetLeft-p.clientWidth/2+a.clientWidth/2;}});
+  }
+  window.addEventListener('scroll',cur,{passive:true}); window.addEventListener('hashchange',cur); cur();
+})();
+</script></body></html>
