@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>2026-12-25 · 小红书每日选题</title><style>
+:root{--bg:#f3f1eb;--surface:#fffcf7;--ink:#1a1c1b;--ink-2:#3d433f;--mut:#59656b;--line:#e2ddd2;--accent:#0d6b52;--accent-soft:#e4f3ec;--warn:#8a5a00;--warn-soft:#fff3d6;--ok:#1e6b3a;--ok-soft:#e6f4ea;--shadow:0 1px 2px rgba(26,28,27,.04),0 8px 24px rgba(26,28,27,.06);--r:14px;--nav-w:14rem}
+*{box-sizing:border-box}html{scroll-behavior:auto}
+body{margin:0;color:var(--ink);background:var(--bg);font:16.5px/1.7 "PingFang SC","Hiragino Sans GB","Noto Sans SC",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.shell{display:grid;grid-template-columns:var(--nav-w) minmax(0,1fr);max-width:none;margin:0 auto;min-height:100vh}
+.nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:1.4rem 1rem 2rem;border-right:1px solid var(--line);background:linear-gradient(180deg,#f7f5ef,var(--bg))}
+.nav .brand{font-weight:750;font-size:.95rem;margin:0 0 .3rem}
+.nav .meta{font-size:.76rem;color:var(--mut);margin:0 0 1rem;line-height:1.45}
+.nav a{display:block;color:var(--ink-2);text-decoration:none;font-size:.82rem;padding:.32rem .5rem;border-radius:8px;margin:.08rem 0}
+.nav a:hover,.nav a:focus,.nav a.on{background:var(--accent-soft);color:var(--accent)}
+.nav a.on{font-weight:650}
+.nav .sec{font-size:.7rem;letter-spacing:.06em;color:var(--mut);margin:.9rem 0 .3rem;padding-left:.5rem}
+.main{padding:1.6rem clamp(1rem,3vw,3rem) 4rem;min-width:0;max-width:78rem}
+h1{font-size:clamp(1.35rem,2.2vw,1.75rem);letter-spacing:-.025em;margin:0 0 .55rem;font-weight:750;line-height:1.28}
+h2{font-size:1.2rem;margin:2.4rem 0 1rem;padding-bottom:.4rem;border-bottom:2px solid var(--accent);font-weight:700;scroll-margin-top:.5rem;letter-spacing:-.01em}
+h3{font-size:1rem;margin:.15rem 0 .45rem;font-weight:700}
+p,li{color:var(--ink-2)}.muted{color:var(--mut);font-size:.92rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.1rem;margin:.7rem 0;box-shadow:var(--shadow)}
+.verdict{border-color:#b7d9cb;border-left:4px solid var(--accent);background:linear-gradient(180deg,#fff,#fffcf7);padding:1.15rem 1.25rem 1.2rem}
+.verdict .lead{margin:0 0 .85rem;color:var(--ink);font-weight:650;font-size:1.05rem;max-width:46rem;line-height:1.75}
+.verdict ul{margin:.2rem 0 .7rem;padding-left:1.15rem}
+.verdict li{margin:.35rem 0}
+.one{font-size:.95rem;color:var(--ok);background:var(--ok-soft);border-radius:10px;padding:.65rem .85rem;margin:.85rem 0 0;font-weight:650}
+.tag{display:inline-block;font-size:11px;font-weight:650;background:var(--ok-soft);color:var(--ok);padding:.1rem .45rem;border-radius:999px;margin-left:.35rem;vertical-align:middle}
+.tag.accent{background:var(--accent-soft);color:var(--accent)}
+.warn{font-size:.86rem;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:.55rem .7rem;margin:.7rem 0}
+a{color:var(--accent);text-underline-offset:3px}
+code{font-size:.78rem;background:#efeae0;padding:.05rem .3rem;border-radius:4px}
+table{width:100%;border-collapse:collapse;font-size:.86rem;background:var(--surface);margin:.5rem 0}
+th,td{border:1px solid var(--line);padding:.4rem .5rem;text-align:left;vertical-align:top}th{background:#efeae0}
+.tw{overflow-x:auto;margin:.5rem 0 1.2rem;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+.tw table{margin:0;min-width:36rem}
+.tw th{background:#f7f5ef;font-size:.78rem;color:var(--mut)}
+.tw td,.tw th{padding:.55rem .7rem}
+td.num{font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right;font-weight:650;color:var(--accent)}
+td.nowrap{white-space:nowrap}
+ul.compact{margin:.2rem 0 0;padding-left:1.1rem;font-size:.84rem}
+.kwgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(17.5rem,1fr));gap:1rem;align-items:stretch}
+.kwcard{margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.05rem 1.05rem;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:100%}
+.kwh{display:flex;align-items:baseline;justify-content:space-between;gap:.6rem;margin:0 0 .55rem;padding-bottom:.55rem;border-bottom:1px solid var(--line)}
+.kwh h3{margin:0;font-size:1.02rem;font-weight:750;letter-spacing:-.01em}
+.kwbadge{flex:0 0 auto;font-size:.72rem;font-weight:650;color:var(--accent);background:var(--accent-soft);padding:.18rem .5rem;border-radius:999px;white-space:nowrap}
+.kwnote{margin:0 0 .7rem;font-size:.88rem;color:var(--mut);line-height:1.55}
+ol.posts{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem;flex:1}
+ol.posts li{margin:0;padding:.55rem .6rem;border-radius:10px;background:#f7f5ef;border:1px solid transparent}
+ol.posts li:hover{border-color:var(--line);background:#fff}
+ol.posts a{display:block;color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;font-weight:650;font-size:.92rem;line-height:1.4}
+.pmeta{display:block;margin-top:.28rem;font-size:.75rem;color:var(--mut);font-weight:500;line-height:1.4}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(20rem,1fr));gap:1rem}
+.cols .card{margin:0;padding:1.05rem 1.15rem}
+.cols .card h3{margin:0 0 .55rem;font-size:1.02rem;line-height:1.35}
+.cols .card p{margin:.45rem 0;font-size:.92rem}
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(22rem,1fr));gap:1rem;align-items:start}
+.pick{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.1rem 1.15rem 1.2rem;margin:0;box-shadow:var(--shadow);position:relative}
+.pick .n{position:absolute;top:.95rem;right:1rem;font-size:.72rem;font-weight:700;color:var(--mut);letter-spacing:.04em}
+.pick h3{font-size:1.08rem;margin:0 1.8rem .55rem 0;font-weight:750;line-height:1.35}
+.row{margin:.45rem 0;font-size:.92rem;line-height:1.55}
+.row b{display:block;font-size:.72rem;color:var(--mut);font-weight:650;letter-spacing:.03em;margin-bottom:.08rem}
+.insp{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(18rem,1fr));gap:.75rem}
+.insp li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.85rem 1rem;margin:0;box-shadow:var(--shadow)}
+.insp .t{font-weight:650;font-size:.95rem}
+.insp .m{font-size:.8rem;color:var(--mut);margin-top:.15rem}
+.insp .a{font-size:.86rem;color:var(--ink-2);margin-top:.25rem}
+ul.x{margin:.4rem 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.65rem}
+ul.x li{margin:0;padding:.85rem 1rem;background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+ul.x li b{display:block;margin-bottom:.25rem;color:var(--ink)}
+.signals{margin:.3rem 0 0;padding-left:1.15rem}
+.signals li{margin:.28rem 0;color:var(--ink-2);font-size:.92rem}
+.foot{margin-top:2.5rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem}
+.mob{display:none;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;gap:.35rem;margin:0 0 1rem;position:sticky;top:0;z-index:5;background:var(--bg);padding:.55rem 0}
+.mob a{font-size:.78rem;background:var(--accent-soft);color:var(--accent);text-decoration:none;padding:.2rem .5rem;border-radius:999px;white-space:nowrap}
+.mob a.on{background:var(--accent);color:#fff}
+details.rawfold{margin:1rem 0;border:1px solid var(--line);border-radius:12px;background:var(--surface);padding:.4rem .9rem .9rem}
+details.rawfold > summary{cursor:pointer;font-weight:700;padding:.55rem 0;color:var(--ink)}
+.hub-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1rem 1.05rem;margin:.6rem 0;box-shadow:var(--shadow)}
+.hub-card a{color:var(--ink);text-decoration:none;font-weight:700;font-size:1.02rem}
+.hub-card a:hover{color:var(--accent)}
+.hub-card p{margin:.35rem 0 0;color:var(--ink-2);font-size:.9rem}
+.toc a{display:inline-block;margin:0 .55rem .35rem 0;font-size:.88rem;color:var(--accent);text-decoration:none;background:var(--accent-soft);padding:.28rem .6rem;border-radius:999px}
+.partial{font-size:.86rem;color:var(--warn);background:var(--warn-soft);border-radius:8px;padding:.55rem .7rem;margin:0 0 1rem}
+.sec-ico{display:inline-block;margin-right:.35rem;font-style:normal;font-weight:700;opacity:.9}.brand-row{display:flex;align-items:center;gap:.55rem;margin:0 0 .3rem}.brand-row img{width:28px;height:28px;border-radius:7px;flex:0 0 auto}.rawfold{margin:.6rem 0 1.2rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:.4rem .9rem .7rem}.rawfold summary{cursor:pointer;font-weight:650;color:var(--accent);padding:.35rem 0}
+.topics{grid-template-columns:repeat(auto-fit,minmax(18rem,1fr))}
+.topics .pick{min-width:0;overflow-wrap:anywhere;background:#fffcf7;border:1px solid var(--line);border-radius:16px;padding:1rem 1.1rem 1.05rem}
+.topics .pk-top{display:flex;align-items:center;justify-content:space-between;min-height:1.3rem;margin-bottom:.35rem}
+.topics .pick .n{position:static}
+.topics .pick h3{color:var(--accent);margin:0 0 .5rem;font-size:1.05rem}
+.topics .pill{display:inline-block;font-size:.72rem;font-weight:650;background:var(--accent-soft);color:var(--accent);padding:.12rem .6rem;border-radius:999px}
+.topics .who,.topics .why1{margin:.3rem 0;font-size:.92rem;line-height:1.55}
+.topics .who b{font-size:.72rem;color:var(--mut);margin-right:.4rem}
+.topics .refs{margin:.45rem 0 .2rem;padding-left:1.1rem;font-size:.86rem}
+.topics .refs li{margin:.15rem 0}
+.topics details.more{margin-top:.5rem;font-size:.88rem}
+.topics details.more>summary{cursor:pointer;color:var(--accent);font-weight:650}
+details.verdict-fold{margin:1rem 0 0}
+details.verdict-fold>summary{cursor:pointer;font-weight:650;color:var(--mut);padding:.35rem 0}
+@media(max-width:900px){
+  .shell{grid-template-columns:1fr}.nav{display:none}.mob{display:flex}
+  .main{padding:1.1rem 1rem 3rem}
+  h2,h1{scroll-margin-top:3.6rem}
+  .topics,.cols,.kwgrid,.insp{grid-template-columns:1fr}
+  .mob{margin:0 -1rem .8rem;padding:.5rem 1rem}
+  .kwh{flex-wrap:wrap}
+}
+</style><link rel="stylesheet" href="../xhs-shell.css" data-xhs-shell></head><body><div class="shell"><aside class="nav"><div class="brand-row"><img src="../icon.svg" alt=""/><p class="brand" style="margin:0">每日选题 · 2026-12-25</p></div><p class="meta">北京时间 07:22–07:29 采集 · AI具身牛马只读</p><div class="sec">导航</div><a href="../">小红书全入口</a><a href="index.html">往期归档</a><div class="sec">本日目录</div><a href="#summary">今日结论</a><a href="#hot">达标热帖（2 篇）</a><a href="#analysis">逐帖拆解</a><a href="#actions">给 Ocean 的 2 条做法</a><a href="#search">关键词轮巡（4 词）</a><a href="#ops">点名监控与发布地图</a></aside><main class="main">
+<div class="mob"><a href="../">小红书全入口</a><a href="index.html">往期归档</a><a href="#hot">达标热帖</a><a href="#actions">具体做法</a></div>
+<h1>2026-12-25 小红书每日选题</h1>
+<p class="muted">采集时间：2026-12-25 07:22–07:29 北京时间｜门槛：近 7 天赞 ≥ 200 或藏 ≥ 300；近 8–30 天赞 ≥ 500 或藏 ≥ 800（筛选面板仅提供「一周内」，无「一个月内」，未用半年内）。</p>
+
+<h2 id="summary">今日结论</h2>
+<div class="card">
+<ul>
+<li><strong>达标热帖 2 篇（已全部精读）</strong>：在「需求优先级 复盘」（最多点赞 + 一周内）中筛出 2 篇达标帖，均达到近 7 天赞 ≥ 200 且藏 ≥ 300 门槛，其中 1 篇为 60 粉小号图文（8/8 页读全），1 篇为 7129 粉视频（读完正文与评论）。</li>
+<li><strong>其余 3 词无达标</strong>：「怎么写PRD」最高 101 赞、「知识库 效果」最高 37 赞、「自动化触达」最高 18 赞，均未达门槛，不进热帖区。</li>
+<li><strong>点名监控（红发魔女Amber）</strong>：12.5 万粉 / 获赞与收藏 153.3 万，自 12-22 以来无新帖；此前排在前列的 3 篇今天在主页公开列表不可见。</li>
+<li><strong>发布地图（AI具身牛马）</strong>：粉丝 130 / 获赞与收藏 2537，主页最新仍是 12-22 排行榜帖，无新发帖，未新增登记；旧帖补登已于 12-19 清完。</li>
+</ul>
+</div>
+
+<h2 id="hot">达标热帖（2 篇）</h2>
+<div class="card">
+<h3>1. <a href="https://www.xiaohongshu.com/explore/6b25256c000000002a0053b2" target="_blank" rel="noopener">3天搭好自己的工作台！！</a>（图文 8/8 页 · 60 粉小号）</h3>
+<ul>
+<li><strong>数据</strong>：赞 379 / 藏 333 / 评 163（2026-12-25 07:28 北京时间读取）</li>
+<li><strong>发布时间</strong>：6 天前 湖南（相对日期，可信度中）</li>
+<li><strong>作者</strong>：豆姐说AI（粉丝 60 / 获赞与收藏 1096，2026-12-25 07:28 北京时间核验）</li>
+<li><strong>来源词</strong>：「需求优先级 复盘」（最多点赞 + 一周内，第 11 位泛匹配卡片）</li>
+<li><strong>讲什么</strong>：展示用 AI 在 3 天内搭建的网页版「个人工作管理 AI 工作台」，含 9 个模块（首页仪表盘、本周完成率、今日重点任务、日程、项目管理、快速收集、知识库、工作复盘、今日成就积分），强调模块联动与 AI 工作助手生成复盘草稿。8 页图卡全部为笔记本屏幕实拍界面。</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>2. <a href="https://www.xiaohongshu.com/explore/6b2690cf000000001600bd7b" target="_blank" rel="noopener">10年工作经验总结出来的SOP大全</a>（视频 00:21 · 仅读正文与评论）</h3>
+<ul>
+<li><strong>数据</strong>：赞 330 / 藏 519 / 评 14（2026-12-25 07:29 北京时间读取）</li>
+<li><strong>发布时间</strong>：5 天前 江苏（相对日期，可信度中）</li>
+<li><strong>作者</strong>：福尔梅斯（粉丝 7129 / 获赞与收藏 40.7 万，2026-12-25 07:29 北京时间核验）</li>
+<li><strong>来源词</strong>：「需求优先级 复盘」（最多点赞 + 一周内，第 12 位泛匹配卡片）</li>
+<li><strong>讲什么</strong>：未观看视频，仅读文字。作者把过往高赞单篇整理为 9 套职场 SOP 文本清单（任务接收、优先级判断、拒绝、过程求助、汇报、复盘、沟通留痕、提问、写方案），正文直接列出每套 4 到 6 步。置顶评论关联 2.9 万赞原帖。</li>
+</ul>
+</div>
+
+<h2 id="analysis">逐帖拆解</h2>
+<div class="card">
+<h3>热帖 1：3天搭好自己的工作台！！</h3>
+<ul>
+<li><strong>可见事实</strong>：60 粉小号在 6 天内获赞 379 / 藏 333 / 评 163，评赞比高；首图直接展示完整成品工作台界面，正文按 9 个模块拆开写，且加入了「完成任务加分」的成就积分设计；前排可见评论几乎全是「求分享」，作者统一回复「ok」。</li>
+<li><strong>待验证解释</strong>：「3 天 DIY 个人工作台」降低了读者对开发门槛的心理预期，成品界面直给叠加「求分享」私域互动，可能共同推高了评论与收藏。</li>
+<li><strong>缺证</strong>：无曝光、点击率与真实使用留存数据；作者未公开所用技术栈与源码，图卡里的项目数据偏演示样板，无法验证日常坚持使用的真实效果。</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>热帖 2：10年工作经验总结出来的SOP大全</h3>
+<ul>
+<li><strong>可见事实</strong>：藏 519 高于赞 330（藏赞比约 1.57）；正文直接给出 9 套完整步骤清单，不需要看长视频就能存作速查表；作者置顶链接了 2.9 万赞原帖；评论区有一条长评论追问「发现风险是当天报老板，还是先自己试一次」，作者未作答。</li>
+<li><strong>待验证解释</strong>：清单速查型结构天然偏收藏；将历史已验证的高赞单篇做成合集，降低了冷启动风险。</li>
+<li><strong>缺证</strong>：无完播率与曝光数据；合集只给主干步骤，没有交代边界条件（例如风险升级时机），留出了具体场景的追问空间。</li>
+</ul>
+</div>
+
+<h2 id="actions">给 Ocean 的 2 条具体做法</h2>
+<div class="card">
+<h3>做法 1：搭个人AI工作台，为什么越全越没人用？</h3>
+<ul>
+<li><strong>标题候选（18 字）</strong>：搭个人AI工作台，为什么越全越没人用？</li>
+<li><strong>一篇只讲一件事</strong>：个人 AI 工作台从 9 个模块减到 1 个高频闭环入口，解决搭完三天就吃灰的问题。</li>
+<li><strong>对哪些人管用</strong>：想用 AI 搭个人看板或工作台，但过去用笔记软件和表格半个月就弃坑的产品经理和互联网打工人。</li>
+<li><strong>同类最高赞帖子</strong>：待核（本次仅抽样近 7 天，未全站拉取历史最高赞；今日同池最高为 60 粉小号「3天搭好自己的工作台！！」赞 379 / 藏 333 / 评 163）。</li>
+<li><strong>最近最高赞帖子</strong>：「3天搭好自己的工作台！！」（豆姐说AI，60 粉，6 天前，赞 379 / 藏 333 / 评 163）。</li>
+<li><strong>提纲建议</strong>：首图抛出反差「9 个模块的 AI 工作台很帅，为什么多数人用不过一周」；图 2 拆清「上线等于解掉前置，不等于养成日常习惯」；图 3 给 3 条减法标准（每天必开、5 秒能录入、看完能决定下一步）；图 4 给一张单页精简工作台样板；收尾不喊口号，留一个真实筛选问题。</li>
+<li><strong>已发稿差异（对照发布地图）</strong>：已发「PM 实测5套 AI工作流：方案时间缩短1/3！」讲 5 套工作流提效，已发「每月花200刀喂Claude，PM实战分享」讲记忆维护；本篇只讲「工作台为什么越全越容易吃灰、怎么只留一个高频入口」，不重复讲工具合集。</li>
+<li><strong>课程方法 / 素材与缺口</strong>：对应 TK-13（实验文化：承认一开始未必知道正确答案；上线后采用与习惯养成有滞后）与 TK-14（不能只看收录条数，要看真实调用）。缺口：若用第一人称写，需 Ocean 补一句自己日常工作地图里「每天真正打开的是哪一格、哪一格后来删了」。</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>做法 2：项目出风险，当天报老板还是先自己扛？</h3>
+<ul>
+<li><strong>标题候选（18 字）</strong>：项目出风险，当天报老板还是先自己扛？</li>
+<li><strong>一篇只讲一件事</strong>：直接回答热帖 2 评论区没人答的痛点，用 3 个条件判断项目出风险时该当天升级还是先自行排查一轮。</li>
+<li><strong>对哪些人管用</strong>：在大厂或中大型团队带跨部门项目、怕报早了显得没能力又怕报晚了背锅的产品经理和项目负责人。</li>
+<li><strong>同类最高赞帖子</strong>：福尔梅斯主页置顶原帖「10年工作经验积累下来的SOP…」（主页可见赞 2.9 万，属历史老帖，仅作结构参考）。</li>
+<li><strong>最近最高赞帖子</strong>：「10年工作经验总结出来的SOP大全」（福尔梅斯，7129 粉，5 天前，赞 330 / 藏 519 / 评 14）。</li>
+<li><strong>提纲建议</strong>：首图直接用真实纠结发问；图 2 区分「发了消息通知」和「真正解掉阻塞」是两回事；图 3 给 3 问判断卡（是否影响上线死线、是否需要跨团队资源、自己 24 小时内能不能验证）；图 4 给「向上汇报风险」的 3 句话结构（现状与影响、已试过的排查、需要拍板的选项）。</li>
+<li><strong>已发稿差异（对照发布地图）</strong>：已发「汇报沟通提建议，在大厂我用GAIN四步」讲日常提建议表达，已发「我在大厂推需求的三步框架」讲需求推进；本篇只写「风险升级时机」这一件事，切口完全错开。</li>
+<li><strong>课程方法 / 素材与缺口</strong>：对应 TK-12（把「已通知」和「已解决」拆开看）与 TK-13（定位真实阻塞点）。缺口：目前缺少 Ocean 亲身处理某次延期或风险升级的原话，写稿前需 Ocean 确认是否补一个脱敏案例，或保持中性清单叙述。</li>
+</ul>
+</div>
+
+<h2 id="search">今日关键词轮巡（4 词）</h2>
+<div class="card">
+<table>
+<thead><tr><th>主题</th><th>关键词</th><th>排序与时间</th><th>扫卡 / 打开</th><th>达标数</th><th>最高可见赞</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>TK-16</td><td>怎么写PRD</td><td>最多点赞 + 一周内</td><td>12 / 0</td><td>0</td><td>101</td><td>最高为「写PRD，第一步要想清什么？」（4 天前）</td></tr>
+<tr><td>TK-14</td><td>知识库 效果</td><td>最多点赞 + 一周内</td><td>12 / 0</td><td>0</td><td>37</td><td>最高为「个人知识库怎么搭建」（3 天前）</td></tr>
+<tr><td>TK-13</td><td>需求优先级 复盘</td><td>最多点赞 + 一周内</td><td>12 / 2</td><td>2</td><td>379</td><td>前 10 严格匹配最高 4 赞；第 11、12 泛匹配达标并精读</td></tr>
+<tr><td>TK-12</td><td>自动化触达</td><td>最多点赞 + 一周内</td><td>12 / 0</td><td>0</td><td>18</td><td>多为外贸与私域拓客</td></tr>
+</tbody>
+</table>
+</div>
+
+<details class="card"><summary>观察中（未达标，不进热帖区、不给选题）</summary>
+<ul>
+<li>「写PRD，第一步要想清什么？」（秀明说，4 天前，视频，卡片赞 101，未达标）</li>
+<li>「寒假找实习结算6️⃣｜百度产品经理-offer版」（一只咸鱼～，6 天前，图文，卡片赞 56，未达标）</li>
+<li>「AI 产品的 PRD 怎么写？一图看懂」（XiaoY做产品，5 天前，视频，卡片赞 45，未达标）</li>
+<li>「个人知识库怎么搭建」（小新学习日记，3 天前，视频，卡片赞 37，未达标）</li>
+</ul>
+</details>
+
+<h2 id="ops">点名监控、辅助输入与发布地图</h2>
+<div class="card">
+<ul>
+<li><strong>点名监控（红发魔女Amber，hongfamonvAI）</strong>：07:23 北京时间只读核验，12.5 万粉 / 获赞与收藏 153.3 万。自 12-22 以来无新帖；此前排在前列的 3 篇（「真人实拍 + AI特效，太离谱了！」等）今天在主页公开列表不可见。已写入 amber.json。人物库暂无她的独立成长页。</li>
+<li><strong>发布地图（AI具身牛马）</strong>：07:22 北京时间核验主页，粉丝 130 / 获赞与收藏 2537，最新仍是 12-22 排行榜帖（卡片赞 5），无新发帖，未新增登记。旧帖补登已于 12-19 清完，仅剩 2 篇详情只显示编辑时间、没有初发日，不猜。</li>
+<li><strong>辅助输入</strong>：2026-12-25 X 早报已落地（线上可见）。过去一天 X 点赞无新增（最新 id 仍为 2026-11-30 已入库那条），追加 0 条。</li>
+</ul>
+</div>
+</main></div></body></html>
